@@ -1,0 +1,1 @@
+print("Mahogany Teakwood-inspired kitchen candle (original blend). Melt 200g soy wax to 75C. Off heat at 65C stir in 18g fragrance: 7g mahogany, 6g black teakwood, 3g dark oak, 2g frosted lavender (9% load). Center a CD-12 wick in a 220ml tin, pour at 57C, cool undisturbed 24h, cure 7 days. Trim wick to 5mm; never leave burning unattended.")
